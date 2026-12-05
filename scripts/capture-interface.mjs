@@ -9,7 +9,7 @@ try {
   const desktop = await browser.newPage({ viewport: { width: 1440, height: 1100 } });
   const response = await desktop.goto(base, { waitUntil: "networkidle" });
   if (!response || response.status() !== 200) throw new Error("Storefront did not return HTTP 200.");
-  await desktop.getByRole("heading", { name: "Aurora Shop - Sua Loja Online Premium" }).waitFor();
+  await desktop.getByRole("heading", { name: "Bem-vindo ao Aurora Shop" }).waitFor();
   if (await desktop.locator(".product-card").count() !== 6) throw new Error("Expected six demo product cards.");
   if (await desktop.getByRole("button", { name: "Adicionar ao Carrinho" }).count() !== 6) throw new Error("Expected six demo cart buttons.");
   desktop.once("dialog", async dialog => {
