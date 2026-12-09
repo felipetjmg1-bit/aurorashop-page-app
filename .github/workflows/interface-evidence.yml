@@ -54,7 +54,7 @@ jobs:
           if [ -f /tmp/aurorashop-http.pid ]; then kill "$(cat /tmp/aurorashop-http.pid)" || true; fi
       - name: Upload browser evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: aurorashop-real-static-interface
           path: |
