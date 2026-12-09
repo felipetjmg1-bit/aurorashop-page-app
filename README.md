@@ -81,3 +81,7 @@ Consulte o [guia textual com as etapas do projeto](docs/PROCESSO-PASSO-A-PASSO.m
 
 - [Workflow Playwright para a vitrine estática](.github/workflows/interface-evidence.yml)
 - [Escopo e limitações das evidências](docs/INTERFACE-EVIDENCE.md)
+
+## Engenharia e manutenção
+
+Consulte o [baseline de engenharia](docs/ENGINEERING_BASELINE.md) para maturidade observada, arquitetura verificável, plano de validação, segurança e critérios de release.
